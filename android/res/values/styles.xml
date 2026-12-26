@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="WangduTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:colorAccent">#365FB6</item>
+        <item name="android:windowBackground">#EFF0F2</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">#EFF0F2</item>
+        <item name="android:navigationBarColor">#202228</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+</resources>
